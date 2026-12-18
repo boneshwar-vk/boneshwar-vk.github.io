@@ -41,8 +41,8 @@
   <header class="page-hero container">
     <p class="eyebrow reveal"><span class="spark" aria-hidden="true">✦</span> Selected work</p>
     <h1 class="reveal">Projects</h1>
-    <p class="lead reveal">A curated selection of research and applied projects spanning deep learning, generative
-      models, computer vision, and bioinformatics. Select any project to expand the details.</p>
+    <p class="lead reveal">A curated selection of research and applied projects spanning interpretability, protein design,
+      generative models, on-device AI, and bioinformatics. Select any project to expand the details.</p>
   </header>
 
   <main class="container">
@@ -62,7 +62,7 @@
           introduced for vision models in Goodfire's Block-Sparse Featurizer, carries over to language. The main arm
           compares a vanilla BSF at block size 4 against block size 1 (a signed TopK SAE), alongside a standard
           ReLU-TopK SAE, the published Gemma Scope JumpReLU SAE and the raw residual stream as a no-dictionary
-          baseline. Comparisons follow a preregistered primary and exploratory split with bootstrap statistics and a
+          baseline. Comparisons follow a primary and exploratory split, fixed in advance, with bootstrap statistics and a
           transfer probe on in-distribution and out-of-distribution questions.
           <div class="hl"><span>Interpretability</span><span>Sparse autoencoders</span><span>Gemma-2-9B</span></div>
           <div class="pub-links"><a href="https://github.com/boneshwar-vk/BSF-on-text" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0024 12.5C24 5.87 18.63.5 12 .5z"/></svg> View on GitHub</a></div>
@@ -79,12 +79,13 @@
           <svg class="acc-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
         </button>
         <div class="acc-body"><div><div class="acc-content">
-          Uses quantities with known physical values (backbone dihedral angles on a circle or torus, helix twist,
-          measured binding affinities) to ask, layer by layer, where a protein foundation model represents structural
-          geometry, dynamics and function. The project recovers these as identifiable coordinates up to isometry,
-          tests whether the model causally uses them with wrap-around steering that a single-direction feature cannot
-          fake, and separates the stored physical truth from the model's own confidence (pLDDT, interface scores) to
-          flag confidently wrong outputs.
+          An early-stage project that uses quantities with known physical values (backbone dihedral angles on a
+          circle or torus, helix twist, measured binding affinities) to ask, layer by layer, where a protein
+          foundation model represents structural geometry, dynamics and function. It aims to recover these as
+          identifiable coordinates up to isometry, test whether the model causally uses them through wrap-around
+          steering that a single-direction feature cannot fake, and separate the stored physical truth from the
+          model's own confidence (pLDDT, interface scores). The first phase, a synthetic calibration test, is
+          implemented and passing.
           <div class="hl"><span>Protein language models</span><span>Interpretability</span><span>Causal steering</span></div>
           <div class="pub-links"><a href="https://github.com/boneshwar-vk/epistemic-geometry" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0024 12.5C24 5.87 18.63.5 12 .5z"/></svg> View on GitHub</a></div>
         </div></div></div>
@@ -137,7 +138,7 @@
       <div class="acc-item reveal">
         <button class="acc-head" aria-expanded="false">
           <div class="acc-titles">
-            <p class="acc-title">InductiveGNN for Glioblastoma Single-Cell Data</p>
+            <p class="acc-title">InductiveGNN for Glioblastoma Data</p>
             <p class="acc-sub">Inductive graph neural network pipeline for GBM datasets</p>
           </div>
           <span class="acc-when">Aug 2024 &ndash; Sep 2024</span>
@@ -145,9 +146,9 @@
         </button>
         <div class="acc-body"><div><div class="acc-content">
           Python implementation of an inductive graph neural network pipeline for glioblastoma (GBM) datasets.
-          Inductive training lets the model embed and classify cells it never saw during training, rather than being
-          tied to a fixed graph.
-          <div class="hl"><span>Graph neural networks</span><span>Single-cell</span><span>Bioinformatics</span></div>
+          Inductive training lets the model generalize to nodes it never saw during training, rather than being tied
+          to a fixed graph.
+          <div class="hl"><span>Graph neural networks</span><span>Glioblastoma</span><span>Bioinformatics</span></div>
           <div class="pub-links"><a href="https://github.com/boneshwar-vk/InductiveGNN" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5C5.37.5 0 5.87 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12.01 12.01 0 0024 12.5C24 5.87 18.63.5 12 .5z"/></svg> View on GitHub</a></div>
         </div></div></div>
       </div>
